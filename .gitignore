@@ -1,11 +1,38 @@
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+service_account.json
+*.pem
+*.key
+
+# Dependencies and virtual environments
 node_modules/
 venv/
 .venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Company data and Excel files
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.json
+logs/
+ticket_counter.json
+
+# Logs and generated files
+*.log
 test-results/
 playwright-report/
 reports/
-*.log
-service_account.json
-logs/ticket_counter.json
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
